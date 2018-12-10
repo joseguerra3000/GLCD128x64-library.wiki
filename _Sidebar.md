@@ -1,3 +1,18 @@
-1. [Functions](#functions)
-
-1.1. [GLCD128x64()](https://github.com/joseguerra3000/GLCD128x64-library/wiki#glcd128x64)
+1. [Functions](#functions) <br>
+1.1. [GLCD128x64()](#glcd128x64) <br>
+1.2. [begin()](#begin) <br>
+1.3. [home()](#home) <br>
+1.4. [setCursor()](#setCursor) <br>
+1.5. [write()](#write) <br>
+1.6. [print()](#print) <br>
+1.7. [cursor()](#cursor) <br>
+1.8. [noCursor()](#noCursor) <br>
+1.9. [blink()](#blink) <br>
+1.10. [noBlink()](#noBlink) <br>
+1.11. [display()](#display) <br>
+1.12. [noDisplay()](#noDisplay) <br>
+1.13. [graphicMode()](#graphicMode) <br>
+1.14. [drawPixel()](#drawPixel) <br>
+1.15. [drawCircle()](#drawCircle) <br>
+1.16. [renderScreenBuffer()](#renderScreenBuffer) <br>
+1.17. [clearScreenBuffer()](#clearScreenBuffer) <br>
