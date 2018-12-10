@@ -11,15 +11,15 @@ Description
 Creates a variable of type GLCD. The display can be controlled using 8 data lines. The RW pin can be tied to ground instead of connected to a pin on the Arduino, the PBS pin can be tied to Vcc instread of connected to a pin on the Arduino; if so, omit its from this function's parameters. 
 
 
-@Syntax
+* Syntax
 
-` GLCD128x64( rs, rw, en, pbs, d7, d6, d5, d4, d3, d2, d1, d0 )
+`GLCD128x64( rs, rw, en, pbs, d7, d6, d5, d4, d3, d2, d1, d0 ) `
 
-GLCD128x64( rs, rw, en, d7, d6, d5, d4, d3, d2, d1, d0 )
+`GLCD128x64( rs, rw, en, d7, d6, d5, d4, d3, d2, d1, d0 )`
 
-GLCD128x64( rs, en, d7, d6, d5, d4, d3, d2, d1, d0 ) `
+`GLCD128x64( rs, en, d7, d6, d5, d4, d3, d2, d1, d0 ) `
 
-@Parameters
+* Parameters
 rs: the number of the Arduino pin that is connected to the RS pin on the LCD
 
 rw: the number of the Arduino pin that is connected to the RW pin on the LCD (optional)
@@ -31,41 +31,41 @@ pbs: the number of the Arduino pin that is connected to the PBS pin on the LCD
 d7, d6, d5, d4, d3, d2, d1, d0: the numbers of the Arduino pins that are connected to the corresponding data pins on the LCD.
 
 
-@Example
-#include <GLCD128x64.h>
+* Example
+`#include <GLCD128x64.h>`
 
-GLCD128x64 glcd( 17, 16, 18, 14, 7, 6, 5, 4, 11, 10, 9, 8 );
+`GLCD128x64 glcd( 17, 16, 18, 14, 7, 6, 5, 4, 11, 10, 9, 8 );`
 
-void setup() {
-  //set up the GLCD
-  glcd.begin();
-}
+`void setup() {`
+  `//set up the GLCD`
+  `glcd.begin();`
+`}`
   
-void loop(){}
+`void loop(){}`
 
 
 ## begin()
 
-@Description
+* Description
 Initialize the interface to the GLCD screen. begin() function needs to be called before aby other GLCD library function.
 
-@Syntax
+* Syntax
 glcd.begin()
 
-@Parameters
+* Parameters
 None
 
 
 
 ## clear()
 
-@Description
+* Description
 Clears the GLCD screen and positions the cursor in the upper-left corner. 
 
-@Syntax
+* Syntax
 glcd.clear()
 
-@Parameters
+* Parameters
 None
 
 @Note
