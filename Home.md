@@ -13,12 +13,11 @@ Creates a variable of type GLCD. The display can be controlled using 8 data line
 
 @Syntax
 
-`GLCD128x64( rs, rw, en, pbs, d7, d6, d5, d4, d3, d2, d1, d0 )
+` GLCD128x64( rs, rw, en, pbs, d7, d6, d5, d4, d3, d2, d1, d0 )
 
 GLCD128x64( rs, rw, en, d7, d6, d5, d4, d3, d2, d1, d0 )
 
-GLCD128x64( rs, en, d7, d6, d5, d4, d3, d2, d1, d0 )
-`
+GLCD128x64( rs, en, d7, d6, d5, d4, d3, d2, d1, d0 ) `
 
 @Parameters
 rs: the number of the Arduino pin that is connected to the RS pin on the LCD
