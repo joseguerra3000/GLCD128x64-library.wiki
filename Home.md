@@ -5,8 +5,7 @@ This library allows an Arduino board to control Graphic Liquid Crystal Displays 
 # Functions
 
 
-GLCD128x64()
-------------
+## GLCD128x64()
 
 @Description
 Creates a variable of type GLCD. The display can be controlled using 8 data lines. The RW pin can be tied to ground instead of connected to a pin on the Arduino, the PBS pin can be tied to Vcc instread of connected to a pin on the Arduino; if so, omit its from this function's parameters. 
@@ -41,8 +40,7 @@ void setup() {
 void loop(){}
 
 
-begin()
--------
+## begin()
 
 @Description
 Initialize the interface to the GLCD screen. begin() function needs to be called before aby other GLCD library function.
@@ -55,8 +53,7 @@ None
 
 
 
-clear()
--------
+## clear()
 
 @Description
 Clears the GLCD screen and positions the cursor in the upper-left corner. 
@@ -71,8 +68,7 @@ None
 This function only can be called on text mode
 
 
-home()
--------
+## home()
 
 @Description
 Positions the cursor in the upper-left of the GLCD. That is, use that location in outputting subsequent text to the display. To also clear the display, use the clear() function instead. 
@@ -88,8 +84,7 @@ This function only can be called on text mode
 
 
 
-setCursor()
------------
+## setCursor()
 
 @Description
 Position the GLCD cursor; that is, set the location at which subsequent text written to the LCD will be displayed. 
@@ -107,8 +102,7 @@ This function only can be called on text mode
 
 
 
-write()
------------
+## write()
 
 @Description
 Position the GLCD cursor; that is, set the location at which subsequent text written to the LCD will be displayed. 
@@ -124,8 +118,8 @@ This function only can be called on text mode
 
 
 
-print()
------------
+## print()
+
 
 @Description
 Position the GLCD cursor; that is, set the location at which subsequent text written to the LCD will be displayed. 
@@ -142,8 +136,7 @@ BASE (optional): the base in which to print numbers: BIN for binary (base 2), DE
 This function only can be called on text mode
 
 
-cursor()
------------
+## cursor()
 
 @Description
 Display the GLCD cursor: an underscore (line) at the position to which the next character will be written.
@@ -158,8 +151,7 @@ None
 This function only can be called on text mode
 
 
-noCursor()
------------
+## noCursor()
 
 @Description
 Hides the GLCD cursor. 
