@@ -20,18 +20,20 @@ Creates a variable of type GLCD. The display can be controlled using 8 data line
 `GLCD128x64( rs, en, d7, d6, d5, d4, d3, d2, d1, d0 ) `
 
 * Parameters
-rs: the number of the Arduino pin that is connected to the RS pin on the LCD
 
-rw: the number of the Arduino pin that is connected to the RW pin on the LCD (optional)
+`rs`: the number of the Arduino pin that is connected to the RS pin on the LCD
 
-en: the number of the Arduino pin that is connected to the EN pin on the LCD 
+`rw`: the number of the Arduino pin that is connected to the RW pin on the LCD (optional)
 
-pbs: the number of the Arduino pin that is connected to the PBS pin on the LCD
+`en`: the number of the Arduino pin that is connected to the EN pin on the LCD 
+
+`pbs`: the number of the Arduino pin that is connected to the PBS pin on the LCD
 
 d7, d6, d5, d4, d3, d2, d1, d0: the numbers of the Arduino pins that are connected to the corresponding data pins on the LCD.
 
 
 * Example
+
 `#include <GLCD128x64.h>`
 
 `GLCD128x64 glcd( 17, 16, 18, 14, 7, 6, 5, 4, 11, 10, 9, 8 );`
@@ -47,12 +49,15 @@ d7, d6, d5, d4, d3, d2, d1, d0: the numbers of the Arduino pins that are connect
 ## begin()
 
 * Description
+
 Initialize the interface to the GLCD screen. begin() function needs to be called before aby other GLCD library function.
 
 * Syntax
-glcd.begin()
+
+`glcd.begin()`
 
 * Parameters
+
 None
 
 
@@ -60,47 +65,58 @@ None
 ## clear()
 
 * Description
+
 Clears the GLCD screen and positions the cursor in the upper-left corner. 
 
 * Syntax
-glcd.clear()
+
+`glcd.clear()`
 
 * Parameters
 None
 
-@Note
+* Note
+
 This function only can be called on text mode
 
 
 ## home()
 
-@Description
+* Description
+
 Positions the cursor in the upper-left of the GLCD. That is, use that location in outputting subsequent text to the display. To also clear the display, use the clear() function instead. 
 
-@Syntax
-glcd.home()
+* Syntax
 
-@Parameters
+`glcd.home()`
+
+* Parameters
+
 None
 
-@Note
-This function only can be called on text mode
+* Notes
 
+This function only can be called on text mode
 
 
 ## setCursor()
 
-@Description
+* Description
+
 Position the GLCD cursor; that is, set the location at which subsequent text written to the LCD will be displayed. 
 
-@Syntax
-glcd.setCursor( col, row )
+* Syntax
 
-@Parameters
-col: the column at which to position the cursor (with 0 being the first column)
-row: the row at which to position the cursor (with 0 being the first row) 
+`glcd.setCursor( col, row )`
 
-@Note:
+* Parameters
+
+`col`: the column at which to position the cursor (with 0 being the first column)
+
+`row`: the row at which to position the cursor (with 0 being the first row) 
+
+* Notes
+
 The cursor in this class of GLCD take two consecutive positions, in consecuence the max column number is 8. 
 This function only can be called on text mode
 
@@ -108,16 +124,20 @@ This function only can be called on text mode
 
 ## write()
 
-@Description
+* Description
+
 Position the GLCD cursor; that is, set the location at which subsequent text written to the LCD will be displayed. 
 
-@Syntax
-glcd.write( data )
+* Syntax
 
-@Parameters
+`glcd.write( data )`
+
+* Parameters
+
 data: the character to write to the display 
 
-@Note
+* Notes
+
 This function only can be called on text mode
 
 
@@ -125,206 +145,258 @@ This function only can be called on text mode
 ## print()
 
 
-@Description
+* Description
+
 Position the GLCD cursor; that is, set the location at which subsequent text written to the LCD will be displayed. 
 
-@Syntax
-glcd.print( data )
-glcd.print( data, BASE )
+* Syntax
 
-@Parameters
-data: the data to print (char, byte, int, long, or string) 
-BASE (optional): the base in which to print numbers: BIN for binary (base 2), DEC for decimal (base 10), OCT for octal (base 8), HEX for hexadecimal (base 16). 
+`glcd.print( data )`
+`glcd.print( data, BASE )`
 
-@Note
+* Parameters
+
+`data`: the data to print (char, byte, int, long, or string) 
+
+`BASE` (optional): the base in which to print numbers: BIN for binary (base 2), DEC for decimal (base 10), OCT for octal (base 8), HEX for hexadecimal (base 16). 
+
+* Notes
 This function only can be called on text mode
 
 
 ## cursor()
 
-@Description
+* Description
+
 Display the GLCD cursor: an underscore (line) at the position to which the next character will be written.
 
-@Syntax
-glcd.cursor()
+* Syntax
 
-@Parameters
+`glcd.cursor()`
+
+* Parameters
+
 None
 
-@Note
+* Note
+
 This function only can be called on text mode
 
 
 ## noCursor()
 
-@Description
+* Description
+
 Hides the GLCD cursor. 
 
-@Syntax
-glcd.noCursor()
+* Syntax
 
-@Parameters
+`glcd.noCursor()`
+
+* Parameters
+
 None
 
-@Note
+* Note
+
 This function only can be called on text mode
 
 
 
-blink()
------------
+## blink()
 
-@Description
+* Description
+
 Display the blinking GLCD cursor.
 
-@Syntax
-glcd.blink()
+* Syntax
 
-@Parameters
+`glcd.blink()`
+
+* Parameters
+
 None
 
-@Note
+* Notes
+
 This function only can be called on text mode
 
 
-noBlink()
------------
+## noBlink()
 
-@Description
+* Description
+
 Turns off the blinking GLCD cursor. 
 
-@Syntax
-glcd.noBlink()
+* Syntax
 
-@Parameters
+`glcd.noBlink()`
+
+* Parameters
+
 None
 
-@Note
+* Notes
+
 This function only can be called on text mode
 
 
-display()
------------
+## display()
 
-@Description
+* Description
+
 Turns on the GLCD display, after it's been turned off with noDisplay(). This will restore the text (and cursor) that was on the display. 
 
-@Syntax
-glcd.display()
+* Syntax
 
-@Parameters
+`glcd.display()`
+
+* Parameters
+
 None
 
-@Note
+* Notes
+
 This function only can be called on text mode
 
 
-noDisplay()
------------
+## noDisplay()
 
-@Description
+* Description
+
 Turns off the GLCD display, without losing the text currently shown on it. 
 
-@Syntax
-glcd.noDisplay()
+* Syntax
 
-@Parameters
+`glcd.noDisplay()`
+
+* Parameters
+
 None
 
-@Note
+* Notes
+
 This function only can be called on text mode
 
 
-graphicMode()
------------
+## graphicMode()
 
-@Description
+* Description
+
 Put the GLCD on graphic mode. 
 
-@Syntax
-glcd.graphicMode()
+* Syntax
 
-@Parameters
+`glcd.graphicMode()`
+
+* Parameters
+
 None
 
 
-drawPixel()
------------
+## drawPixel()
 
-@Description
+* Description
+
 Draw one pixel on BufferScreen
 
-@Syntax
-glcd.drawPixel( x, y );
+* Syntax
 
-@Parameters
-x: horizontal coordinate. range = [0; 128)
-y: vertical coordinate. Range = [0; 64)
+`glcd.drawPixel( x, y );`
 
-@Notes:
+* Parameters
+
+`x`: horizontal coordinate. range = [0; 128)
+
+`y`: vertical coordinate. Range = [0; 64)
+
+* Notes:
+
 This function work over one buffer, for display the change use the function renderScreenBuffer()
 
 
-drawCircle()
------------
+## drawCircle()
 
-@Description
+* Description
+
 Draw one circle on the Screen Buffer 
 
-@Syntax
-glcd.drawCircle( x, y, r );
+* Syntax
 
-@Parameters
-x: horizontal coordinate for circle center. range = [0; 128)
-y: vertical coordinate for circle center. Range = [0; 64)
-r: radius of the circle
+`glcd.drawCircle( x, y, r );`
 
-@Notes:
+*  Parameters
+
+`x`: horizontal coordinate for circle center. range = [0; 128)
+
+`y`: vertical coordinate for circle center. Range = [0; 64)
+
+`r`: radius of the circle
+
+* Notes
+
 This function work over one buffer, for display the change use the function renderScreenBuffer()
 
 
 
-renderScreenBuffer()
---------------------
+##  renderScreenBuffer()
 
-@Description
+* Description
+
 Display the content of screen buffer on the GLCD
 
-@Syntax
-glcd.renderScreenBuffer( );
-glcd.renderScreenBuffer( screen_section );
+* Syntax
 
-@Parameters
+`glcd.renderScreenBuffer( );`
+`glcd.renderScreenBuffer( screen_section );`
+
+* Parameters
+
 screen_section: one of the next constants
-	SCREEN_COMPLETE: update the entire screen
-	SCREEN_TOP_HALF: update the top half screen
-	SCREEN_BOTTOM_HALF : update the bottom half screen
-  	SCREEN_QUADRANT_1 : update the quadrant 1 of screen 
-  	SCREEN_QUADRANT_2 : update the quadrant 2 of screen
-  	SCREEN_QUADRANT_3 : update the quadrant 3 of screen
-  	SCREEN_QUADRANT_4 : update the quadrant 4 of screen 
 
-@Note
+	`SCREEN_COMPLETE`: update the entire screen
+
+	`SCREEN_TOP_HALF`: update the top half screen
+
+	`SCREEN_BOTTOM_HALF` : update the bottom half screen
+
+  	`SCREEN_QUADRANT_1` : update the quadrant 1 of screen 
+
+  	`SCREEN_QUADRANT_2` : update the quadrant 2 of screen
+
+  	`SCREEN_QUADRANT_3` : update the quadrant 3 of screen
+
+  	`SCREEN_QUADRANT_4` : update the quadrant 4 of screen 
+
+* Note
+
 +-----------+-----------+
+
 | QUADRANT2 | QUADRANT1 |
+
 +-----------+-----------+
+
 | QUADRANT3 | QUADRANT4 |
+
 +-----------+-----------+
 
 
-clearScreenBuffer()
--------------------
+## clearScreenBuffer()
 
-@Description
+* Description
+
 Off all bit of screen buffer
 
-@Syntax
-glcd.clearScreenBuffer( );
+* Syntax
 
-@Parameters
+`glcd.clearScreenBuffer( );`
+
+* Parameters
+
 None
 
-@Notes
+* Notes
+
 This function work over one buffer, for display the change use the function renderScreenBuffer()
 
 
