@@ -151,7 +151,7 @@ Position the GLCD cursor; that is, set the location at which subsequent text wri
 
 * Syntax
 
-`glcd.print( data )`
+`glcd.print( data )`<br>
 `glcd.print( data, BASE )`
 
 * Parameters
